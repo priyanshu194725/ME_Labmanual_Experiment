@@ -1,0 +1,41 @@
+.container{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    border: 2px solid black;
+    padding:30px;
+    margin: 30px auto;
+    width:80% ;
+}
+.card{
+    text-align: center;
+    padding: 15px;
+    width: 200px;
+    min-height: 180px;
+    background-color: white;
+    box-shadow: 0 2px 8px lightgray;
+}
+.circle{
+    width: 80px;
+    height: 80px;
+    background-color: royalblue;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 50%;
+}
+
+.card h1{
+    margin: 10px 0;
+    font-size: 18px;
+}
+.card p{
+    margin: 5px;
+    font-size: 14px;
+}
